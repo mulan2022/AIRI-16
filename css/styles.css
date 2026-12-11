@@ -371,11 +371,11 @@ code {
   position: relative;
   width: 100%;
   max-width: 440px;
-  aspect-ratio: 1 / 1.04;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
-  padding: 8px;
+  align-items: start;
+  gap: 18px;
+  padding: 12px 8px 18px;
 }
 
 .fan-card {
@@ -388,6 +388,7 @@ code {
   cursor: pointer;
   transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
   overflow: hidden;
+  display: block;
 }
 
 .fan-card:nth-child(1) { transform: translateY(10px) rotate(-1.6deg); }
