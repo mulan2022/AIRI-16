@@ -37,6 +37,9 @@ create index if not exists idx_airi16_family on public.airi16_submissions (famil
 create index if not exists idx_airi16_created_at on public.airi16_submissions (created_at desc);
 
 -- 2. 开启行级安全 (RLS)：只允许匿名提交，禁止匿名读取/修改/删除原始单条记录
+grant usage on schema public to anon, authenticated;
+grant insert on table public.airi16_submissions to anon, authenticated;
+
 alter table public.airi16_submissions enable row level security;
 
 drop policy if exists "Allow anonymous insert" on public.airi16_submissions;

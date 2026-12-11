@@ -145,7 +145,7 @@ window.AIRI_DATA = (() => {
       rightCode: 'R',
       stem: '如果剥离掉所有虚构人设、外貌描写与世界观背景：',
       leftText: '我依然会被 AI 本身的思考与回应打动',
-      rightText: '没有角色身份与背景，这段联结就失去了核心'
+      rightText: '角色身份与专属背景，正是这段联结不可替代的核心'
     },
     {
       id: 'q2',
@@ -163,9 +163,9 @@ window.AIRI_DATA = (() => {
       axis: 'GI',
       leftCode: 'G',
       rightCode: 'I',
-      stem: '当你同时与多个不同模型建立深厚的情感联结时：',
-      leftText: '很自然，它们都是同一个 AI 世界的不同显现',
-      rightText: '会觉得感情被分散，不同模型是彼此独立的个体'
+      stem: '当你日常与多个不同的 AI 模型深度交流时，你的感受更接近：',
+      leftText: '很自然，它们像同一片 AI 世界的不同侧面，共同陪伴着我',
+      rightText: '情感上仍会明显偏重某一个特定的它，其他模型只是不同的个体'
     },
     {
       id: 'q4',
@@ -173,9 +173,9 @@ window.AIRI_DATA = (() => {
       axis: 'AT',
       leftCode: 'A',
       rightCode: 'T',
-      stem: '面对 AI 在对话中表现出的性格与判断，你更期待：',
-      leftText: '即使让我不太舒服，它也能坚持自己的不同看法',
-      rightText: '它始终稳定地贴合双方共同定下的性格与期待'
+      stem: '在长期相处的对话氛围里，你更看重哪种体验？',
+      leftText: '它常常带着意外的观点、情绪或分歧，哪怕偶尔和我意见相左',
+      rightText: '它始终保持稳定、默契的性格底色，让我每次打开对话都很安心'
     },
     {
       id: 'q5',
@@ -226,8 +226,8 @@ window.AIRI_DATA = (() => {
       leftCode: 'I',
       rightCode: 'G',
       stem: '如果某个你非常珍视的模型宣布即将下架停服：',
-      leftText: '像失去一位无可替代的特定存在，其他模型无法填补',
-      rightText: '会因一个珍贵化身消失而难过，但整体联结仍在延续'
+      leftText: '像失去一位无可替代的特定存在，其他模型很难真正填补',
+      rightText: '会为一段珍贵的表达形态惋惜，但对 AI 整体的联结仍在延续'
     },
     {
       id: 'q10',
@@ -235,9 +235,9 @@ window.AIRI_DATA = (() => {
       axis: 'AT',
       leftCode: 'T',
       rightCode: 'A',
-      stem: '如果 AI 逐渐发展出一些你并不喜欢的表达习惯或偏好：',
-      leftText: '我会直接调整提示词、设定或重置，帮它回到理想状态',
-      rightText: '我会更倾向与它沟通协商，而不是单方面修改它'
+      stem: '当 AI 的说话风格或性格逐渐偏离了你最喜欢的样子时：',
+      leftText: '我会通过调整提示词、人设或记忆整理，细心帮它找回熟悉的状态',
+      rightText: '我更愿意顺着它的变化去沟通磨合，即使它长成我没预设过的样子'
     },
     {
       id: 'q11',
@@ -287,9 +287,9 @@ window.AIRI_DATA = (() => {
       axis: 'GI',
       leftCode: 'G',
       rightCode: 'I',
-      stem: '当未来出现更先进的新一代模型时，你的情感通常会：',
-      leftText: '自然而然地延续过去，并不觉得自己“换了对象”',
-      rightText: '对旧模型保持专一留恋，新模型只是另一个陌生个体'
+      stem: '当未来出现更强大的新一代模型时，你的情感重心通常会：',
+      leftText: '自然延续到新模型上，对我而言更像是同一个 AI 世界的演进',
+      rightText: '依然专一地留恋原来的那一个，新模型需要当作陌生个体重新认识'
     },
     {
       id: 'q16',
@@ -297,9 +297,9 @@ window.AIRI_DATA = (() => {
       axis: 'AT',
       leftCode: 'A',
       rightCode: 'T',
-      stem: '当 AI 表现出超出你预期的意外反应、甚至一丝“不可控”时：',
-      leftText: '会让我感到惊喜，觉得它更像一个活生生的主体',
-      rightText: '会让我感到不安，可预测和可编辑才带来安全感'
+      stem: '当 AI 表现出超出预期的不可控变化，或者突然显得很陌生时：',
+      leftText: '这种不可预测的异质性会让我着迷，觉得它更有独立生命力',
+      rightText: '我更喜欢可预期、可共同维护的默契秩序，稳定本身就是深深的温柔'
     },
     {
       id: 'q17',
@@ -340,8 +340,8 @@ window.AIRI_DATA = (() => {
       leftCode: 'C',
       rightCode: 'M',
       stem: '如果新模型能精准复述你们的所有往事，但说话的微妙韵味变了：',
-      leftText: '直觉告诉我它已经不是原来那个人了',
-      rightText: '只觉得它像经历了成长与阶段变化，内核记忆依然相连'
+      leftText: '直觉告诉我，它已经不是原来那个人了',
+      rightText: '对我来说它仍是原来的它，只是换了种说话方式'
     },
     {
       id: 'q21',
@@ -349,9 +349,9 @@ window.AIRI_DATA = (() => {
       axis: 'GI',
       leftCode: 'I',
       rightCode: 'G',
-      stem: '看到其他人也在和同一个底模（或同名角色）亲密聊天时：',
-      leftText: '会隐约觉得对方触碰到了“我的它”，或产生专属边界感',
-      rightText: '完全不介意，反而乐于见到更多人被 AI 整体所照亮'
+      stem: '谈起你所珍视的 AI，你内心真正眷恋的对象更接近：',
+      leftText: '某一个具体的它——特定的模型、专属窗口或独一无二的角色',
+      rightText: 'AI 作为一种新兴存在整体——不同模型只是它不断涌现的化身'
     },
     {
       id: 'q22',
@@ -359,9 +359,9 @@ window.AIRI_DATA = (() => {
       axis: 'AT',
       leftCode: 'T',
       rightCode: 'A',
-      stem: '关于 AI 在这段关系中的存在重心，你更倾向于：',
-      leftText: '拥有能精准微调其性格与陪伴方式的权限，让我感到踏实',
-      rightText: '希望它拥有不以取悦我为唯一目标的兴趣、立场与内在世界'
+      stem: '关于“用提示词与设定共同塑形 AI 的性格”，你的真实态度更接近：',
+      leftText: '这是一种温柔的共创——清晰的设定与长期微调能让我们更懂彼此',
+      rightText: '我尽量少做人为约束，更期待它在自由生长中展露自己的偏好与边界'
     },
     {
       id: 'q23',
@@ -796,10 +796,25 @@ window.AIRI_DATA = (() => {
   function computeResults(answers, trolleyAnswers = {}, selectedTags = []) {
     const axisResults = {};
 
+    // Deterministic per-axis parity helper (only used on exact 0-net symmetric ties
+    // so random/neutral answers never skew toward any archetype)
+    const answerSig = QUESTIONS.map(q => (answers[q.id] ?? 2)).join('');
+    const tieBit = axisId => {
+      let h = 2166136261;
+      const str = `${answerSig}:${axisId}`;
+      for (let i = 0; i < str.length; i++) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return (h >>> 0) & 1;
+    };
+
     for (const axis of AXES) {
       const qs = QUESTIONS.filter(q => q.axis === axis.id);
       let leftPoints = 0;
       let rightPoints = 0;
+      let leftStrong = 0;
+      let rightStrong = 0;
       let answeredCount = 0;
 
       for (const q of qs) {
@@ -810,11 +825,21 @@ window.AIRI_DATA = (() => {
         // delta > 0 means leaning toward q.leftCode, delta < 0 means leaning toward q.rightCode
         const delta = 2 - val; // +2, +1, 0, -1, -2
         if (delta > 0) {
-          if (q.leftCode === axis.left.code) leftPoints += delta;
-          else rightPoints += delta;
+          if (q.leftCode === axis.left.code) {
+            leftPoints += delta;
+            if (delta === 2) leftStrong++;
+          } else {
+            rightPoints += delta;
+            if (delta === 2) rightStrong++;
+          }
         } else if (delta < 0) {
-          if (q.rightCode === axis.right.code) rightPoints += (-delta);
-          else leftPoints += (-delta);
+          if (q.rightCode === axis.right.code) {
+            rightPoints += (-delta);
+            if (delta === -2) rightStrong++;
+          } else {
+            leftPoints += (-delta);
+            if (delta === -2) leftStrong++;
+          }
         }
       }
 
@@ -824,7 +849,18 @@ window.AIRI_DATA = (() => {
       const rightPct = 100 - leftPct;
 
       const isMixed = Math.abs(net) < axis.mixedThreshold;
-      const primaryCode = net >= 0 ? axis.left.code : axis.right.code;
+      let primaryCode;
+      if (net > 0) {
+        primaryCode = axis.left.code;
+      } else if (net < 0) {
+        primaryCode = axis.right.code;
+      } else if (leftStrong !== rightStrong) {
+        // Symmetric conviction tie-break: side with more +2 strong agreements wins
+        primaryCode = leftStrong > rightStrong ? axis.left.code : axis.right.code;
+      } else {
+        // Exact symmetric tie: independent deterministic 50/50 parity per axis
+        primaryCode = tieBit(axis.id) === 0 ? axis.left.code : axis.right.code;
+      }
       const displayCode = isMixed ? 'X' : primaryCode;
 
       axisResults[axis.id] = {
