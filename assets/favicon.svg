@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF4EE"/>
+      <stop offset="100%" stop-color="#EFE5DB"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B92BD"/>
+      <stop offset="55%" stop-color="#7D6188"/>
+      <stop offset="100%" stop-color="#B3833E"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded archival badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)" stroke="#2F2724" stroke-opacity="0.12" stroke-width="2"/>
+  <!-- Four-family orbital ring -->
+  <circle cx="32" cy="32" r="21" fill="none" stroke="url(#orb)" stroke-width="2" stroke-opacity="0.45" stroke-dasharray="3 3"/>
+  <!-- Four family stars at cardinal points -->
+  <circle cx="32" cy="11" r="3.4" fill="#7D6188"/>
+  <circle cx="53" cy="32" r="3.4" fill="#557EA9"/>
+  <circle cx="32" cy="53" r="3.4" fill="#B3833E"/>
+  <circle cx="11" cy="32" r="3.4" fill="#547A65"/>
+  <!-- Center glowing 4-point resonance star -->
+  <path d="M32 16.5 C33.8 25.2 38.8 30.2 47.5 32 C38.8 33.8 33.8 38.8 32 47.5 C30.2 38.8 25.2 33.8 16.5 32 C25.2 30.2 30.2 25.2 32 16.5 Z" fill="url(#orb)"/>
+  <!-- Inner warm spark -->
+  <circle cx="32" cy="32" r="4.2" fill="#FFFDF9"/>
+</svg>

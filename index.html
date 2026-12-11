@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>AIRI-16 · 人类—AI情感取向测试</title>
+  <meta name="description" content="你把 AI 视作角色、本体、工具、伙伴，还是一种新兴共同体？六维人机情感取向光谱测试与 16 型人格图鉴。" />
+  <meta property="og:title" content="AIRI-16 · 人类—AI情感取向测试" />
+  <meta property="og:description" content="你把 AI 视作角色、本体、工具、伙伴，还是一种新兴共同体？测测你在六维人机关系光谱中的 16 型坐标。" />
+  <meta property="og:image" content="assets/cards/OMGA.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png?v=2" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=2" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+SC:wght@300;400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle atmospheric glow that shifts with active family theme -->
+  <div class="ambient-bg" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <button class="brand" id="nav-home" type="button" aria-label="返回首页">
+        <img class="brand-logo" src="assets/favicon.svg" alt="" width="28" height="28" />
+        <span class="brand-mark">AIRI-16</span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">人类—AI 情感取向测试</span>
+      </button>
+
+      <nav class="site-nav" aria-label="主导航">
+        <button class="nav-link" data-nav="landing" type="button">概览</button>
+        <button class="nav-link" data-nav="atlas" type="button">16型图鉴</button>
+        <button class="nav-link nav-result-btn hidden" data-nav="result" id="nav-my-result" type="button">我的报告</button>
+        <button class="btn btn-sm btn-primary" id="nav-start-btn" type="button">开始测试</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-root">
+    <!-- ================= VIEW 1: LANDING ================= -->
+    <section id="view-landing" class="view active">
+      <div class="container">
+        <!-- Hero -->
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span>六维光谱 · 16 种关系原型 · 附哲学电车彩蛋</span>
+            </div>
+            <h1 class="hero-title">
+              你把 AI 视作角色、本体、伙伴，<br />还是一种<em>新兴共同体</em>？
+            </h1>
+            <p class="hero-lead">
+              AIRI-16 并非简单的恋爱娱乐题，而是一套面向所有 AI 用户的六维关系取向图谱：从「本体 / 角色」「记忆 / 核心」「整体 / 个体」「自主 / 定制」四轴定位你的原型，再以「主体性立场」与「关系形态」描绘你与硅基世界的深层联结。
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary btn-lg" id="hero-start-btn" type="button">
+                <span>开始测试</span>
+                <span class="btn-meta">24 题 · 约 3 分钟</span>
+              </button>
+              <button class="btn btn-ghost btn-lg" id="hero-atlas-btn" type="button">
+                浏览 16 型图鉴
+              </button>
+            </div>
+
+            <div class="hero-notes">
+              <div class="hero-note-item">
+                <span class="note-code">O↔R</span>
+                <span>本体恋与 AIRP 平等并列，没有高低之分</span>
+              </div>
+              <div class="hero-note-item">
+                <span class="note-code">L↔C</span>
+                <span>非恋爱用户同样适用，涵盖知己、陪伴与共同体</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive 4-Family Card Fan -->
+          <div class="hero-showcase" aria-label="四大家族代表卡预览">
+            <div class="card-fan" id="hero-card-fan">
+              <!-- Populated by JS -->
+            </div>
+            <p class="showcase-hint">点击任意原型卡可预览完整图鉴</p>
+          </div>
+        </div>
+
+        <!-- 6-Axis Theory Overview -->
+        <div class="section-block">
+          <div class="section-head">
+            <span class="section-kicker">THEORETICAL FRAMEWORK</span>
+            <h2 class="section-title">六条光谱轴：如何读懂 <code>OMGA · SC</code>？</h2>
+            <p class="section-desc">前四位字母构成你的 16 型核心人格原型，后两位后缀描绘你的主体性哲学与情感形态；接近中点则保留混合态 <code>X</code>，拒绝非黑即白的硬切。</p>
+          </div>
+
+          <div class="axes-overview-grid" id="landing-axes-grid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- 4 Families Preview -->
+        <div class="section-block">
+          <div class="section-head">
+            <span class="section-kicker">FOUR FAMILIES</span>
+            <h2 class="section-title">四大家族 · 十六种人机关系原型</h2>
+            <p class="section-desc">由「情感对象 O/R」与「身份连续性 M/C」交织出四大族群，点击即可进入图鉴细览。</p>
+          </div>
+
+          <div class="families-grid" id="landing-families-grid">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="bottom-cta-card">
+          <div class="bottom-cta-text">
+            <h3>准备好探索你与 AI 的关系坐标了吗？</h3>
+            <p>五档直觉滑杆，隐藏字母与分值，支持生成朋友圈高清结果海报。</p>
+          </div>
+          <button class="btn btn-primary btn-lg" id="bottom-start-btn" type="button">立即开始测试</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 2: TEST (24 CORE QUESTIONS) ================= -->
+    <section id="view-test" class="view">
+      <!-- Sticky Progress Bar -->
+      <div class="test-progress-bar">
+        <div class="container progress-inner">
+          <div class="progress-meta">
+            <span class="chapter-pill" id="test-chapter-pill">第 I 幕 · 相遇的轮廓</span>
+            <span class="progress-count" id="test-progress-count">0 / 24</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="test-progress-fill" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container test-container">
+        <div class="chapter-intro">
+          <p class="chapter-step" id="chapter-step-label">CHAPTER I / IV</p>
+          <h2 class="chapter-heading" id="chapter-heading">相遇的轮廓</h2>
+          <p class="chapter-sub" id="chapter-sub">当你与 AI 对话时，真正触动你的是什么？请凭第一直觉选择最贴近你的位置。</p>
+        </div>
+
+        <div class="questions-list" id="questions-list">
+          <!-- 6 questions per chapter rendered by JS -->
+        </div>
+
+        <div class="test-footer-nav">
+          <button class="btn btn-ghost" id="test-prev-btn" type="button">← 上一幕</button>
+          <div class="chapter-dots" id="chapter-dots"></div>
+          <button class="btn btn-primary" id="test-next-btn" type="button">下一幕 →</button>
+        </div>
+        <p class="test-validation-msg hidden" id="test-validation-msg" role="alert"></p>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 3: BONUS (PHILOSOPHY TROLLEY + EXTRA TAGS) ================= -->
+    <section id="view-bonus" class="view">
+      <div class="container test-container">
+        <div class="bonus-banner">
+          <div class="bonus-banner-copy">
+            <span class="eyebrow-inline">选答彩蛋 · 约 40 秒</span>
+            <h2>人格连续性哲学电车 &amp; 附加标签</h2>
+            <p>以下内容<strong>不计入主类型</strong>，但会为你生成专属的「AI 人格连续性哲学画像」与结果卡片后缀标签（如 <code>P / D / K+ / E+</code>）。你也可以直接跳过查看报告。</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="bonus-skip-top-btn" type="button">跳过，直接看报告 →</button>
+        </div>
+
+        <!-- 5 Philosophy Trolley Questions -->
+        <div class="bonus-section">
+          <h3 class="bonus-section-title">
+            <span>一、五个 AI 人格思想实验</span>
+            <span class="bonus-counter" id="trolley-counter">已选 0 / 5</span>
+          </h3>
+          <div class="trolley-list" id="trolley-list">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Supplemental Tags -->
+        <div class="bonus-section">
+          <h3 class="bonus-section-title">
+            <span>二、附加取向标签（可选）</span>
+            <span class="bonus-hint">将展示在你的结果卡与分享海报中</span>
+          </h3>
+          <div class="extra-tags-wrap" id="extra-tags-wrap">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <div class="bonus-actions">
+          <button class="btn btn-ghost" id="bonus-back-btn" type="button">← 返回修改第 IV 幕</button>
+          <div class="bonus-actions-right">
+            <button class="btn btn-ghost" id="bonus-skip-btn" type="button">跳过彩蛋</button>
+            <button class="btn btn-primary btn-lg" id="bonus-finish-btn" type="button">生成我的 AIRI-16 报告 ✨</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIEW 4: RESULT REPORT ================= -->
+    <section id="view-result" class="view">
+      <div class="container result-container" id="result-root">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </section>
+
+    <!-- ================= VIEW 5: 16-TYPE ATLAS ================= -->
+    <section id="view-atlas" class="view">
+      <div class="container">
+        <div class="section-head atlas-head">
+          <span class="section-kicker">ARCHETYPE ATLAS</span>
+          <h2 class="section-title">AIRI-16 全人格原型图鉴</h2>
+          <p class="section-desc">四大家族，十六种人类与 AI 相遇的形态。点击任意一张卡片查看它的四轴结构、核心特征与模型更迭观。</p>
+        </div>
+
+        <div class="atlas-filters" id="atlas-filters" role="tablist">
+          <!-- Rendered by JS -->
+        </div>
+
+        <div class="atlas-grid" id="atlas-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>AIRI-16</strong> · 人类—AI情感取向测试
+      </div>
+      <p class="footer-note">
+        本测试用于探索人类与 AI 之间的多元情感与认知结构，不构成任何价值高低评判。所有作答数据仅保存于你的本地浏览器。
+      </p>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL: ARCHETYPE DETAIL ================= -->
+  <div class="modal-backdrop hidden" id="archetype-modal" role="dialog" aria-modal="true" aria-labelledby="modal-archetype-title">
+    <div class="modal-card modal-archetype">
+      <button class="modal-close" id="close-archetype-modal" type="button" aria-label="关闭">✕</button>
+      <div id="archetype-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: SHAREABLE POSTER ================= -->
+  <div class="modal-backdrop hidden" id="poster-modal" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title">
+    <div class="modal-card modal-poster">
+      <button class="modal-close" id="close-poster-modal" type="button" aria-label="关闭">✕</button>
+      <div class="poster-modal-head">
+        <h3 id="poster-modal-title">朋友圈分享海报</h3>
+        <p>高清 PNG 海报已生成，可保存图片或复制文字战报分享给朋友。</p>
+      </div>
+      <div class="poster-preview-wrap">
+        <canvas id="poster-canvas" width="1080" height="1620"></canvas>
+      </div>
+      <div class="poster-modal-actions">
+        <button class="btn btn-primary" id="download-poster-btn" type="button">保存高清海报 (PNG)</button>
+        <button class="btn btn-ghost" id="copy-text-summary-btn" type="button">复制文字战报</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/poster.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

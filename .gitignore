@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 原始四格拼图源图（网站实际使用的是 assets/cards/ 下已切好的 16 张独立卡）
+星核族四型人格卡.png
+回声族四型共鸣图鉴.png
+中性AI角色四格叙事海报-1.png
+绿色中性AI化身四格海报-2.png
